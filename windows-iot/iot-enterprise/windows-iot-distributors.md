@@ -25,7 +25,7 @@ For product inquiries, contact one of our knowledgeable distributors in this lis
 
 | Location | Distributor&nbsp;Name | Contact&nbsp;Name | Contact&nbsp;Phone |
 | ------------------------|-----------------------------------------      |-------------------|:--------------:|
-| Brazil                  | NOVENTIQ INTERNATIONAL BRASIL COMERCIO E LICENCIAMENTO DE SOFTWARE LTD   | [info.brasil@softlinegroup.com](mailto:info.brasil@softlinegroup.com)                                | +55 11 5188 8100 |
+| Brazil                  | NOVENTIQ INTERNATIONAL BRASIL COMERCIO E LICENCIAMENTO DE SOFTWARE LTD   | [brazil@noventiq.com](mailto:brazil@noventiq.com)                                | +55 11 5188 8100 |
 | United&nbsp;States      | Advantech Corporation                         | :::no-loc text="Jeff Trager"::: </br>[iot.software@advantech.com](mailto:iot.software@advantech.com) | +1 425-922-0721 |
 | Mexico                  | Advantech Corporation                         | :::no-loc text="Edgar Alarcon"::: </br>[edgar.alarcon@advantech.com.mx](mailto:edgar.alarcon@advantech.com.mx) | +52-669-143-0747 |
 | Colombia                | Advantech Corporation                         | :::no-loc text="Nelson Hernandez"::: </br>[nelson.hernandez@advantech.com](mailto:nelson.hernandez@advantech.com) | +57-320-220-7781 |
