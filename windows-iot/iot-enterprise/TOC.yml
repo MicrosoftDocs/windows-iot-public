@@ -64,6 +64,10 @@
     items:
     - name: Arm Overview
       href: ./ARM64/Arm_Overview.md
+    - name: Qualcomm
+      items:
+      - name: Qualcomm Overview
+        href: ./ARM64/Qualcomm.md
     - name: NXP
       items:
       - name: NXP Overview
